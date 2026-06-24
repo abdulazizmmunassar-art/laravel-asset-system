@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo.png') }}" alt="شعار النظام" class="{{ $attributes->get('class') }} h-12 w-auto object-contain max-w-[180px]">
